@@ -13,8 +13,8 @@ The source describes the result as follows.
 - [1. Packing pieces of two consecutive sizes](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/hornak-wozniak/PROOF.md#L10).
 - [2. Partitions without a smaller extra part](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/hornak-wozniak/PROOF.md#L44).
 - [3. Three regular arms and one smaller extra part](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/hornak-wozniak/PROOF.md#L56).
-- [The endpoint with the most size-$j$ parts](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/hornak-wozniak/PROOF.md#L88).
-- [The endpoint with the fewest size-$j$ parts](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/hornak-wozniak/PROOF.md#L122).
+- [The endpoint with the most size-$`j`$ parts](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/hornak-wozniak/PROOF.md#L88).
+- [The endpoint with the fewest size-$`j`$ parts](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/hornak-wozniak/PROOF.md#L122).
 - [4. Applying the reductions](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/hornak-wozniak/PROOF.md#L146).
 
 ## Scope and prior work recorded by the source
@@ -52,12 +52,12 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 - Dominique Barth, Olivier Baudon, J. Puech (2002-07-01). [Decomposable trees: a polynomial algorithm for tripodes](https://doi.org/10.1016/s0166-218x(00)00322-x).
 - Mirko Horňák, Źsolt Tuza, Mariusz Woźniak (2007-03-04). [On-line arbitrarily vertex decomposable trees](https://doi.org/10.1016/j.dam.2007.02.011).
 - Romain Ravaux (2010-04-26). [Decomposing trees with large diameter](https://doi.org/10.1016/j.tcs.2010.04.032).
-- Davion Qibao Tang, David G. L. Wang, Monica M. Y. Wang (2026-10-29). [$e$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
+- Davion Qibao Tang, David G. L. Wang, Monica M. Y. Wang (2026-10-29). [$`e`$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
 
 - PDF header (HTTP 200). [Retrieved address](https://umv.science.upjs.sk/preprints/dokumenty/A3-2006.pdf).
 - Redirecting (HTTP 200). [Retrieved address](https://doi.org/10.1016/j.disc.2007.04.008).
 - PDF header (HTTP 200). [Retrieved address](https://hereditarnia.ics.upjs.sk/data_files/1297834445_WorkshopProblems2010.pdf).
-- Citation-index seed records. [On arbitrarily vertex decomposable trees](https://doi.org/10.1016/j.disc.2007.04.008) · [Decomposable trees: a polynomial algorithm for tripodes](https://doi.org/10.1016/s0166-218x(00)00322-x) · [On-line arbitrarily vertex decomposable trees](https://doi.org/10.1016/j.dam.2007.02.011) · [Decomposing trees with large diameter](https://doi.org/10.1016/j.tcs.2010.04.032) · [$e$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
+- Citation-index seed records. [On arbitrarily vertex decomposable trees](https://doi.org/10.1016/j.disc.2007.04.008) · [Decomposable trees: a polynomial algorithm for tripodes](https://doi.org/10.1016/s0166-218x(00)00322-x) · [On-line arbitrarily vertex decomposable trees](https://doi.org/10.1016/j.dam.2007.02.011) · [Decomposing trees with large diameter](https://doi.org/10.1016/j.tcs.2010.04.032) · [$`e`$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
 - Crossref query “Horňák–Woźniak conjecture hornak wozniak” returned 12 displayed records (HTTP 200).
 - DataCite Zenodo search returned 0 displayed records (HTTP 200).
 - A separate web search is recorded with its query, titles and URLs in the ledger.

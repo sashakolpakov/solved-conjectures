@@ -40,18 +40,18 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 
 **Bibliographic attribution for cited works**
 
-- Maciej Gawron, Piotr Miska, Maciej Ulas (2017-04-07). [Arithmetic properties of coefficients of power series expansion of $$prod _{n=0}^{infty }left( 1-x^{2^{n}}right) ^{t}$$ ∏ n = 0 ∞ 1 - x 2 n t (with an appendix by Andrzej Schinzel)](https://doi.org/10.1007/s00605-017-1041-2).
+- Maciej Gawron, Piotr Miska, Maciej Ulas (2017-04-07). [Arithmetic properties of coefficients of power series expansion of &#36;&#36;prod _{n=0}^{infty }left( 1-x^{2^{n}}right) ^{t}&#36;&#36; ∏ n = 0 ∞ 1 - x 2 n t (with an appendix by Andrzej Schinzel)](https://doi.org/10.1007/s00605-017-1041-2).
 
 - Client Challenge (HTTP 200). [Retrieved address](https://doi.org/10.1007/s00605-017-1041-2).
 - Arithmetic properties of coefficients of power series expansion of $\prod_{n=0}^{\infty}\left(1-x^{2^{n}}\right)^{t}$ (with an Appendix by Andrze (HTTP 200). [Retrieved address](https://arxiv.org/abs/1703.01955).
-- Citation-index seed records. [Arithmetic properties of coefficients of power series expansion of $$\prod _{n=0}^{\infty }\left( 1-x^{2^{n}}\right) ^{t}$$ ∏ n = 0 ∞ 1 - x 2 n t (with an appen](https://doi.org/10.1007/s00605-017-1041-2).
+- Citation-index seed records. [Arithmetic properties of coefficients of power series expansion of &#36;&#36;\prod _{n=0}^{\infty }\left( 1-x^{2^{n}}\right) ^{t}&#36;&#36; ∏ n = 0 ∞ 1 - x 2 n t (with an appen](https://doi.org/10.1007/s00605-017-1041-2).
 - Crossref query “Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture gawron miska ulas thue morse sign density” returned 12 displayed records (HTTP 200).
 - DataCite Zenodo search returned 0 displayed records (HTTP 200).
 - A separate web search is recorded with its query, titles and URLs in the ledger.
 
 **Related citing works returned by the search**
 
-- [Proof of the Gawron-Miska-Ulas conjecture concerning unboundedness of coefficients of power series expansion of $\prod_{n=0}^{\infty}(1-x^{2^{n}})^m$](https://doi.org/10.48550/arxiv.2606.25825) (2026-06-24).
+- [Proof of the Gawron-Miska-Ulas conjecture concerning unboundedness of coefficients of power series expansion of](https://doi.org/10.48550/arxiv.2606.25825) $`\prod_{n=0}^{\infty}(1-x^{2^{n}})^m`$ (2026-06-24).
 
 The dates and titles identify candidates for comparison. The audit finding records any confirmed overlap.
 

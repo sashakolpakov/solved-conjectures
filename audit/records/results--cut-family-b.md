@@ -43,7 +43,7 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 - Paul Ellis, Thotsaporn Thanatipanonda (2022-09-24). [The arithmetic-periodicity of cut for C={1,2c}](https://doi.org/10.1016/j.dam.2022.08.027).
 
 - Redirecting (HTTP 200). [Retrieved address](https://doi.org/10.1016/j.dam.2022.08.027).
-- The Arithmetic-Periodicity of \textsc{cut} for $\mathcal{C}=\{1,2c\}$ (HTTP 200). [Retrieved address](https://arxiv.org/abs/2203.02457).
+- The Arithmetic-Periodicity of \textsc{cut} for $`\mathcal{C}=\{1,2c\}`$ (HTTP 200). [Retrieved address](https://arxiv.org/abs/2203.02457).
 - ellis thanatipanonda 2022 cut family a conjecture 1 \| trureturing (HTTP 200). [Retrieved address](https://www.trureturing.org/research/ellis-thanatipanonda-2022-cut-family-a-conjecture-1/).
 - Citation-index seed records. [The arithmetic-periodicity of cut for C={1,2c}](https://doi.org/10.1016/j.dam.2022.08.027).
 - External solution records sharing a cited identifier. [Problems/ellis-thanatipanonda-2022-cut-family-a-conjecture-1.md](https://github.com/the-omega-institute/trureturing/blob/12036e5e3cc8d8d9f92467546faa8e37a61702b4/Problems/ellis-thanatipanonda-2022-cut-family-a-conjecture-1.md).

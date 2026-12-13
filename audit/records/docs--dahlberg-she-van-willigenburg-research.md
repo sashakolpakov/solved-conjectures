@@ -41,12 +41,12 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 **Bibliographic attribution for cited works**
 
 - Dominique Barth, Hervé Fournier (2006-03-01). [A degree bound on decomposable trees](https://doi.org/10.1016/j.disc.2006.01.006).
-- Davion Qibao Tang, David G. L. Wang, Monica M. Y. Wang (2026-10-29). [$e$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
+- Davion Qibao Tang, David G. L. Wang, Monica M. Y. Wang (2026-10-29). [$`e`$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
 
 - Schur and $e$-positivity of trees and cut vertices (HTTP 200). [Retrieved address](https://arxiv.org/abs/1901.02468).
 - Redirecting (HTTP 200). [Retrieved address](https://doi.org/10.1016/j.disc.2006.01.006).
 - Graphs missing a connected partition (HTTP 200). [Retrieved address](https://arxiv.org/abs/2409.12934).
-- Citation-index seed records. [A degree bound on decomposable trees](https://doi.org/10.1016/j.disc.2006.01.006) · [$e$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
+- Citation-index seed records. [A degree bound on decomposable trees](https://doi.org/10.1016/j.disc.2006.01.006) · [$`e`$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
 - Crossref query “Dahlberg–She–van Willigenburg conjecture dahlberg she van willigenburg research.md” returned 12 displayed records (HTTP 200).
 - DataCite Zenodo search returned 0 displayed records (HTTP 200).
 - A separate web search is recorded with its query, titles and URLs in the ledger.

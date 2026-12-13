@@ -69,7 +69,7 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 
 **Related citing works returned by the search**
 
-- [Real $$\tau $$-Conjecture for Sum-of-squares: A Unified Approach to Lower Bound and Derandomization](https://doi.org/10.1007/s00224-026-10294-7) (2026-10-03).
+- [Real &#36;&#36;\tau &#36;&#36;-Conjecture for Sum-of-squares: A Unified Approach to Lower Bound and Derandomization](https://doi.org/10.1007/s00224-026-10294-7) (2026-10-03).
 
 The dates and titles identify candidates for comparison. The audit finding records any confirmed overlap.
 

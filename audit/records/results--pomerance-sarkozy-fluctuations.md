@@ -25,7 +25,7 @@ The following qualifications come from the pinned manuscript or its accompanying
 
 [Original passage](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/pomerance-sarkozy-fluctuations/AUDIT.md#L5).
 
-> This note resolves the Pomerance–Sárközy fluctuation hypothesis and identifies the smaller limiting scale; it does not address their separate conjectures on the minimum \(g(n)=1\) infinitely often, the maximal order, or an asymptotic for the exact collision count of \(m+\omega(m)\).
+> This note resolves the Pomerance–Sárközy fluctuation hypothesis and identifies the smaller limiting scale; it does not address their separate conjectures on the minimum $`g(n)=1`$ infinitely often, the maximal order, or an asymptotic for the exact collision count of $`m+\omega(m)`$.
 
 [Original passage](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/pomerance-sarkozy-fluctuations/PROOF.md#L131).
 

@@ -6,7 +6,7 @@
 
 The source describes the result as follows.
 
-> **Theorem.** Fix $r\ge3$. Define $\gamma_3=20/7$ and $\gamma_r=r-1$ for $r\ge4$. Uniformly over $n$-vertex $r$-graphs, ```math D(G)\ \le\ \operatorname{ex}_r(n,K)-(r-\gamma_r)\nu(G)+o(n^r). ``` Consequently the maximum decomposition number is $\operatorname{ex}_r(n,K)+o(n^r)$. Every sequence attaining that value to within $o(n^r)$ is within $o(n^r)$ edge deletions of a $K$-free sequence with $\operatorname{ex}_r(n,K)-o(n^r)$ edges. For any fixed $\epsilon\gt0$, the exact conjectured bound holds for sufficiently large $n$ if $|E(G)|\ge\operatorname{ex}_r(n,K)+\epsilon n^r$.
+> **Theorem.** Fix $r\ge3$. Define $\gamma_3=20/7$ and $\gamma_r=r-1$ for $r\ge4$. Uniformly over $n$-vertex $r$-graphs, ```math D(G)\ \le\ \operatorname{ex}_r(n,K)-(r-\gamma_r)\nu(G)+o(n^r). ``` Consequently the maximum decomposition number is $`\mathop{\mathrm{ex}}_r(n,K)+o(n^r)`$. Every sequence attaining that value to within $o(n^r)$ is within $o(n^r)$ edge deletions of a $K$-free sequence with $`\mathop{\mathrm{ex}}_r(n,K)-o(n^r)`$ edges. For any fixed $\epsilon\gt0$, the exact conjectured bound holds for sufficiently large $n$ if $`|E(G)|\ge\mathop{\mathrm{ex}}_r(n,K)+\epsilon n^r`$.
 
 ## Source outline
 

@@ -54,14 +54,14 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 **Bibliographic attribution for cited works**
 
 - M.P. Chaudhary, Jawher Khmiri, Kamel Mazhouda (2026-01-01). [A note on the behavior of the Li coefficients for automorphic L-functions](https://doi.org/10.7153/jca-2026-28-07).
-- Kamel Mazhouda (2012-08-08). [On the Li coefficients for the Dirichlet $$L$$ -functions](https://doi.org/10.1007/s00605-012-0436-3).
+- Kamel Mazhouda (2012-08-08). [On the Li coefficients for the Dirichlet &#36;&#36;L&#36;&#36; -functions](https://doi.org/10.1007/s00605-012-0436-3).
 - Sami Omar, Raouf Ouni (2017-02-01). [A note on Li’s coefficients for Hecke L-functions](https://doi.org/10.1142/s1793042117501007).
 - Sami Omar, Raouf Ouni, Kamel Mazhouda (2017-01-01). [On the zeros of Dirichlet -functions – RETRACTION](https://doi.org/10.1112/s1461157018000013).
 
 - PDF header (HTTP 200). [Retrieved address](https://files.ele-math.com/articles/jca-28-07.pdf).
 - Ele-Math – Journal of Classical Analysis: A note on the behavior of the Li coefficients for automorphic L-functions (HTTP 200). [Retrieved address](https://jca.ele-math.com/28-07/A-note-on-the-behavior-of-the-Li-coefficients-for-automorphic-L-functions).
 - PDF header (HTTP 200). [Retrieved address](https://www.its.caltech.edu/~dinakar/papers/drama-kor2.pdf).
-- Citation-index seed records. [A note on the behavior of the Li coefficients for automorphic L-functions](https://doi.org/10.7153/jca-2026-28-07) · [On the Li coefficients for the Dirichlet $$L$$ -functions](https://doi.org/10.1007/s00605-012-0436-3) · [A note on Li’s coefficients for Hecke L-functions](https://doi.org/10.1142/s1793042117501007) · [On the zeros of Dirichlet -functions – RETRACTION](https://doi.org/10.1112/s1461157018000013).
+- Citation-index seed records. [A note on the behavior of the Li coefficients for automorphic L-functions](https://doi.org/10.7153/jca-2026-28-07) · [On the Li coefficients for the Dirichlet &#36;&#36;L&#36;&#36; -functions](https://doi.org/10.1007/s00605-012-0436-3) · [A note on Li’s coefficients for Hecke L-functions](https://doi.org/10.1142/s1793042117501007) · [On the zeros of Dirichlet -functions – RETRACTION](https://doi.org/10.1112/s1461157018000013).
 - Crossref query “Chaudhary–Khmiri–Mazhouda conjecture chaudhary khmiri mazhouda” returned 12 displayed records (HTTP 200).
 - DataCite Zenodo search returned 0 displayed records (HTTP 200).
 - A separate web search is recorded with its query, titles and URLs in the ledger.

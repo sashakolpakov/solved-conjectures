@@ -49,13 +49,13 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 **Bibliographic attribution for cited works**
 
 - Florian Pausinger (2020-05-18). [Greedy energy minimization can count in binary: point charges and the van der Corput sequence](https://doi.org/10.1007/s10231-020-00990-7).
-- Ralph Kritzinger, Friedrich Pillichshammer (2022-02-01). [Exact order of extreme $$L_p$$ discrepancy of infinite sequences in arbitrary dimension](https://doi.org/10.1007/s00013-021-01688-9).
+- Ralph Kritzinger, Friedrich Pillichshammer (2022-02-01). [Exact order of extreme &#36;&#36;L_p&#36;&#36; discrepancy of infinite sequences in arbitrary dimension](https://doi.org/10.1007/s00013-021-01688-9).
 - Josef Dick, Friedrich Pillichshammer (2024-12-24). [Lebesgue constants for the Walsh system and the discrepancy of the van der Corput sequence](https://doi.org/10.1007/s00013-024-02087-6).
 
 - Source URL (HTTP 404). [Retrieved address](https://faculty.washington.edu/steinerb/openproblems.pdf).
 - Client Challenge (HTTP 200). [Retrieved address](https://doi.org/10.1007/s10231-020-00990-7).
 - Client Challenge (HTTP 200). [Retrieved address](https://doi.org/10.1007/s00013-021-01688-9).
-- Citation-index seed records. [Greedy energy minimization can count in binary: point charges and the van der Corput sequence](https://doi.org/10.1007/s10231-020-00990-7) · [Exact order of extreme $$L_p$$ discrepancy of infinite sequences in arbitrary dimension](https://doi.org/10.1007/s00013-021-01688-9) · [Lebesgue constants for the Walsh system and the discrepancy of the van der Corput sequence](https://doi.org/10.1007/s00013-024-02087-6).
+- Citation-index seed records. [Greedy energy minimization can count in binary: point charges and the van der Corput sequence](https://doi.org/10.1007/s10231-020-00990-7) · [Exact order of extreme &#36;&#36;L_p&#36;&#36; discrepancy of infinite sequences in arbitrary dimension](https://doi.org/10.1007/s00013-021-01688-9) · [Lebesgue constants for the Walsh system and the discrepancy of the van der Corput sequence](https://doi.org/10.1007/s00013-024-02087-6).
 - Crossref query “Steinerberger’s greedy-energy Fourier conjecture steinerberger greedy fourier” returned 12 displayed records (HTTP 200).
 - DataCite Zenodo search returned 0 displayed records (HTTP 200).
 - A separate web search is recorded with its query, titles and URLs in the ledger.

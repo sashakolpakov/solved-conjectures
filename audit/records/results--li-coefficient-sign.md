@@ -41,14 +41,14 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 **Bibliographic attribution for cited works**
 
 - Kai Zheng (2022-02-25). [On the e-positivity of trees and spiders](https://doi.org/10.1016/j.jcta.2022.105608).
-- Samantha Dahlberg, Adrian She, Stephanie van Willigenburg (2020-01-10). [Schur and $e$-Positivity of Trees and Cut Vertices](https://doi.org/10.37236/8930).
+- Samantha Dahlberg, Adrian She, Stephanie van Willigenburg (2020-01-10). [Schur and $`e`$-Positivity of Trees and Cut Vertices](https://doi.org/10.37236/8930).
 - Ethan Y. H. Li (2025-03-12). [A quantitative way to e-positivity of trees](https://doi.org/10.48550/arxiv.2503.09484).
-- Davion Qibao Tang, David G. L. Wang, Monica M. Y. Wang (2026-10-29). [$e$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
+- Davion Qibao Tang, David G. L. Wang, Monica M. Y. Wang (2026-10-29). [$`e`$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
 
 - A quantitative way to e-positivity of trees (HTTP 200). [Retrieved address](https://arxiv.org/abs/2503.09484v2).
 - aadrianvv · GitHub (HTTP 200). [Retrieved address](https://github.com/aadrianvv).
 - A quantitative way to e-positivity of trees (HTTP 200). [Retrieved address](https://arxiv.org/abs/2503.09484).
-- Citation-index seed records. [On the e-positivity of trees and spiders](https://doi.org/10.1016/j.jcta.2022.105608) · [Schur and $e$-Positivity of Trees and Cut Vertices](https://doi.org/10.37236/8930) · [A quantitative way to e-positivity of trees](https://doi.org/10.48550/arxiv.2503.09484) · [$e$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
+- Citation-index seed records. [On the e-positivity of trees and spiders](https://doi.org/10.1016/j.jcta.2022.105608) · [Schur and $`e`$-Positivity of Trees and Cut Vertices](https://doi.org/10.37236/8930) · [A quantitative way to e-positivity of trees](https://doi.org/10.48550/arxiv.2503.09484) · [$`e`$-Positive caterpillars have maximum degree at most three](https://doi.org/10.48550/arxiv.2610.39481).
 - Crossref query “Chromatic symmetric functions: a non-spider counterexample to Li's coefficient-sign prediction” returned 12 displayed records (HTTP 200).
 - DataCite Zenodo search returned 0 displayed records (HTTP 200).
 - A separate web search is recorded with its query, titles and URLs in the ledger.

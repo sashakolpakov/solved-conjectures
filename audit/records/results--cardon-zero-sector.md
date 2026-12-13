@@ -29,7 +29,7 @@ The ledger includes the intervening sections.
 
 The following qualifications come from the pinned manuscript or its accompanying review.
 
-> The present small-\(\alpha\) counterexample does not resolve it.
+> The present small-$`\alpha`$ counterexample does not resolve it.
 
 [Original passage](https://github.com/1337isnot1337/solved-conjectures/blob/d676ae52308b71d65beac020fb2a1a591a9e6d34/results/cardon-zero-sector/PROOF.md#L241).
 

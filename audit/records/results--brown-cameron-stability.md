@@ -48,12 +48,12 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 - Jason I. Brown, Ben Cameron (2017-10-28). [On the unimodality of independence polynomials of very well-covered graphs](https://doi.org/10.1016/j.disc.2017.10.007).
 - Jason I. Brown, Richard J. Nowakowski (2004-12-13). [Average independence polynomials](https://doi.org/10.1016/j.jctb.2004.10.001).
 - Wei Li, Wei Li, Tong Zhang (2026-09-27). [Unimodality of Forest Independence Polynomials](https://doi.org/10.48550/arxiv.2610.07943).
-- Vsevolod Gubarev (2018-08-12). [$PC$-polynomial of graph](https://doi.org/10.48550/arxiv.1808.03932).
+- Vsevolod Gubarev (2018-08-12). [$`PC`$-polynomial of graph](https://doi.org/10.48550/arxiv.1808.03932).
 
 - adamben04 · GitHub (HTTP 200). [Retrieved address](https://github.com/adamben04).
 - On the Stability of Independence Polynomials (HTTP 200). [Retrieved address](https://doi.org/10.37236/7280).
 - On the Stability of Independence Polynomials (HTTP 200). [Retrieved address](https://arxiv.org/abs/1802.02478).
-- Citation-index seed records. [On the Stability of Independence Polynomials](https://doi.org/10.37236/7280) · [Independence polynomials of well-covered graphs: Generic counterexamples for the unimodality conjecture](https://doi.org/10.1016/j.ejc.2005.04.007) · [On the unimodality of independence polynomials of very well-covered graphs](https://doi.org/10.1016/j.disc.2017.10.007) · [Average independence polynomials](https://doi.org/10.1016/j.jctb.2004.10.001) · [Unimodality of Forest Independence Polynomials](https://doi.org/10.48550/arxiv.2610.07943) · [$PC$-polynomial of graph](https://doi.org/10.48550/arxiv.1808.03932).
+- Citation-index seed records. [On the Stability of Independence Polynomials](https://doi.org/10.37236/7280) · [Independence polynomials of well-covered graphs: Generic counterexamples for the unimodality conjecture](https://doi.org/10.1016/j.ejc.2005.04.007) · [On the unimodality of independence polynomials of very well-covered graphs](https://doi.org/10.1016/j.disc.2017.10.007) · [Average independence polynomials](https://doi.org/10.1016/j.jctb.2004.10.001) · [Unimodality of Forest Independence Polynomials](https://doi.org/10.48550/arxiv.2610.07943) · [$`PC`$-polynomial of graph](https://doi.org/10.48550/arxiv.1808.03932).
 - External solution records sharing a cited identifier. [Problems/ta-hoang-nguyen-2026-ferrers-question-4-1.md](https://github.com/the-omega-institute/trureturing/blob/12036e5e3cc8d8d9f92467546faa8e37a61702b4/Problems/ta-hoang-nguyen-2026-ferrers-question-4-1.md).
 - Crossref query “Brown–Cameron’s independence-root sector and stability problems brown cameron stability” returned 12 displayed records (HTTP 200).
 - DataCite Zenodo search returned 0 displayed records (HTTP 200).

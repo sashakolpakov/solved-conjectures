@@ -24,13 +24,13 @@ For the stronger threshold (c=677/2000), the integer Caccetta–Häggkvist trian
 * If (n=3k), this holds for every (k), since (kge (677/2000)(3k)).
 * If (n=3k+1), it is equivalent to
   [
-  k+1ge rac{677}{2000}(3k+1)
+  k+1ge \frac{677}{2000}(3k+1)
   iff 31kle1323,
   ]
   hence (kle42), i.e. (nle127).
 * If (n=3k+2), it is equivalent to
   [
-  k+1ge rac{677}{2000}(3k+2)
+  k+1ge \frac{677}{2000}(3k+2)
   iff 31kle646,
   ]
   hence (kle20), i.e. (nle62).

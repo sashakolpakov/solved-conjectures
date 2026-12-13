@@ -39,12 +39,12 @@ The page matches use numbered labels from the dossier. Each PDF digest is in the
 
 - Jiang Zeng (2026-10-20). [Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels](https://doi.org/10.48550/arxiv.2610.28691).
 - Jiang Zeng (2026-10-14). [Continuous Narayana Interpolations: Hankel Total Positivity and Log-Convexity Preservation](https://doi.org/10.48550/arxiv.2610.19548).
-- Lenny Tevlin (2026-11-11). [$q$-$γ$-positivity of two $q$-Narayana polynomials](https://doi.org/10.48550/arxiv.2611.15811).
+- Lenny Tevlin (2026-11-11). [$`q`$-$`γ`$-positivity of two $`q`$-Narayana polynomials](https://doi.org/10.48550/arxiv.2611.15811).
 
 - Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels (HTTP 200). [Retrieved address](https://arxiv.org/abs/2610.28691v2).
 - Source URL (HTTP 200). [Retrieved address](https://api.openalex.org/works?filter=cites:W7223203774).
 - Suffridge's Convolution Theorem for Polynomials and Entire Functions Having Only Real Zeros (HTTP 200). [Retrieved address](https://arxiv.org/abs/1210.1102).
-- Citation-index seed records. [Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels](https://doi.org/10.48550/arxiv.2610.28691) · [Continuous Narayana Interpolations: Hankel Total Positivity and Log-Convexity Preservation](https://doi.org/10.48550/arxiv.2610.19548) · [$q$-$γ$-positivity of two $q$-Narayana polynomials](https://doi.org/10.48550/arxiv.2611.15811).
+- Citation-index seed records. [Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels](https://doi.org/10.48550/arxiv.2610.28691) · [Continuous Narayana Interpolations: Hankel Total Positivity and Log-Convexity Preservation](https://doi.org/10.48550/arxiv.2610.19548) · [$`q`$-$`γ`$-positivity of two $`q`$-Narayana polynomials](https://doi.org/10.48550/arxiv.2611.15811).
 - Crossref query “Zeng’s unscaled interlacing question zeng unscaled interlacing” returned 12 displayed records (HTTP 200).
 - DataCite Zenodo search returned 0 displayed records (HTTP 200).
 - A separate web search is recorded with its query, titles and URLs in the ledger.
