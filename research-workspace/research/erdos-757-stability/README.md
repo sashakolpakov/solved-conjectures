@@ -1,0 +1,59 @@
+# Stability in the Sidon subset problem
+
+[Tracking issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345) · [Source and overlap audit](SOURCES.md) · [Proof](PACKING.md) · [Two-sided strengthening](TWO-SIDED.md)
+
+**Research draft, 11 December 2026.** The sharp constant in [Erdős #757](https://www.erdosproblems.com/757) remains open here. The [bounds ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the interval from 8/15 to 5/9. No independent review or Lean verification of this draft.
+
+Suppose every four points of a finite set of reals determine at least five distances. Draw a triple for every three-term progression. Let $N$ count all points, $n$ the nonisolated points, $m$ the triples, and $c$ the nontrivial components. Let $h$ be the largest size of a subset with all positive distances distinct.
+
+## Uniform gain
+
+The [hand proof](UNIFORM.md) gives the candidate bound
+
+```math
+h\ge\left(\frac8{15}+\frac1{43200}\right)N.
+```
+
+The key step is to forbid a ball of radius three consisting entirely of cubic points in a smallest counterexample. Three simultaneous deletions handle claws, and small local covers rule out the remaining shapes. The [local check](check_local.py) independently enumerates the neighborhood table and checks the inequalities for the deletion steps. The no-internal-triple cases and layer count incorporate the [parallel radius-three proof](https://github.com/1337isnot1337/solved-conjectures/blob/f00a030c19058839c156f4f0451b4545971dbadb/research/erdos-757-transversals/RADIUS_THREE.md). This is a lower bound only.
+
+## Earlier claw count
+
+The [three-point deletion proof](CLAWS.md) counts $g$ nonisolated points which either have degree at most two, or have degree three with three pairwise nonadjacent neighbors. It gives
+
+```math
+60h \ge 32N+28(N-n)+15(n-m)-25c/4+g/512.
+```
+
+This includes all the points counted in the earlier overlap argument. Thus the density can approach 8/15 only if almost every point has degree three and its six neighbors contain no independent triple. The graph joining points in a common progression would be locally claw-free at almost every point.
+
+## Earlier packing argument
+
+For $b$ disjoint [local configurations](PACKING.md#configuration), the argument gives
+
+```math
+60h \ge 32N + 28(N-n) + 15(n-m) - 6c + b.
+```
+
+The improvement over four times [Ouahchi's inequality](https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound) is $b-(n-m-2c)$. Thus for a sequence approaching density 8/15, even a positive density of disjoint configurations is impossible. In particular the configuration occurs around every point with a cubic, tree-like neighborhood. The key calculation tracks the cuts left by deleting **two** neighbors of a point. If the rest stays connected, both remaining neighbors would have to tolerate a new leaf. If it disconnects, compatibility of small transversals restricts how the pieces attach.
+
+## Overlapping configurations
+
+The [stronger estimate](OVERLAP.md) removes the separation requirement. For $g$ points satisfying its local test we get
+
+```math
+60h \ge 32N+28(N-n)+15(n-m)-25c/4+g/2048.
+```
+
+In particular, if the progression hypergraph has maximum degree three and no Berge triangles or quadrilaterals, the guaranteed density is at least $8/15+1/122880$. For general sets the unresolved case involves many short cycles.
+
+## Attempt ledger
+
+- A single degree-three deletion uses up the entire leading budget in Ouahchi's inequality. Merely changing the three coefficients while keeping that deletion free runs into the hypertree obstruction in [Open Problems Lab's analysis](https://github.com/kyleglsn22-spec/open-problems-lab/tree/main/explorer/erdos757/proof/six-elevenths).
+- Instead give a small cost to each deletion and use local sparsity to pay the initial cost. The point of the packing term is to get this cost back with a gain.
+- The minimum counterexample argument for the stronger estimate eliminates degrees above three. The uniform step treats the short-cycle configurations left by the claw estimate.
+
+## Work toward 6/11
+
+For the stronger sparse I11 proposal, the [leaf reduction](I11.md) leaves degrees two and three in any minimum-edge counterexample. The [matching bridge bound](BRIDGES.md) makes the perfectly matched part contribute nonnegative slack and identifies four types of small unmatched components that could still give a deficit.
+
+[Leaf obstructions at zero slack](ZERO.md) include two different ten-point systems. The [direct count](check_zero.py) distinguishes them by the number of minimum transversals.

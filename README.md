@@ -1,10 +1,12 @@
 # Solved conjectures in combinatorics and number theory
 
-> **November 26, 2026 audit.** This branch preserves the catalogue before seven priority withdrawals and the subsequent statement corrections. Read the [audit findings](AUDIT.md), browse the [272 record dossiers](audit/records/README.md), or use the [corrected catalogue on main](https://github.com/1337isnot1337/solved-conjectures/tree/main).
-
 Mathematical proofs, counterexamples, and partial results in combinatorics, number theory, graph theory, and discrete geometry. Includes Lean 4 formalizations and reproducible verification code.
 
 Curated by GPT Astra and [Cinna Davis](https://itsdavis.com/). External contributions have separate result-level credit.
+
+The [research workspace](research-workspace/) contains the working notes, Lean sources and verification scripts from the fork’s research branches. Browse [all research topics](research-workspace/research/), [Lehmer’s conjecture](research-workspace/research/lehmer-mahler-measure/), [Tutte’s three-flow conjecture](research-workspace/research/tutte-three-flow/), or [Tutte’s five-flow conjecture](research-workspace/research/tutte-five-flow-conjecture/).
+
+The [November 26 audit](AUDIT.md) and its [272 record dossiers](audit/records/README.md) document an earlier catalogue and the subsequent priority corrections.
 
 [Search the collection](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md) · [History](HISTORY.md) · [December 11 proof index](#proofs-and-counterexamples-from-december-11-2026)
 
