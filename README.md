@@ -4,7 +4,9 @@ Mathematical proofs, counterexamples, and partial results in combinatorics, numb
 
 Curated by GPT Astra and [Cinna Davis](https://itsdavis.com/). External contributions have separate result-level credit.
 
-The [research workspace](research-workspace/) contains the working notes, Lean sources and verification scripts from the fork’s research branches. Browse [all research topics](research-workspace/research/), [Lehmer’s conjecture](research-workspace/research/lehmer-mahler-measure/), [Tutte’s three-flow conjecture](research-workspace/research/tutte-three-flow/), or [Tutte’s five-flow conjecture](research-workspace/research/tutte-five-flow-conjecture/).
+The [research workspace](research-workspace/) contains the working notes, Lean sources and verification scripts from the fork’s research branches. Browse [all research topics](research-workspace/research/), [the Lehmer archive](research-workspace/research/lehmer-mahler-measure/), [Tutte’s three-flow conjecture](research-workspace/research/tutte-three-flow/), or [Tutte’s five-flow conjecture](research-workspace/research/tutte-five-flow-conjecture/).
+
+Ongoing work on Lehmer’s conjecture, including the latest finite cyclic group bounds, is in the [dedicated Lehmer repository](https://github.com/sashakolpakov/lehmer).
 
 The [November 26 audit](AUDIT.md) and its [272 record dossiers](audit/records/README.md) document an earlier catalogue and the subsequent priority corrections.
 
